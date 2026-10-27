@@ -9,6 +9,7 @@ import org.jetbrains.annotations.Nullable;
 import owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge;
 
 import owiegamer.owies_airport_pack_neoforge.block.ModBlocks;
+import owiegamer.owies_airport_pack_neoforge.util.ModTags;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -31,6 +32,16 @@ public class ModBlockTagProvider extends BlockTagsProvider {
 
 
         tag(BlockTags.MINEABLE_WITH_AXE);
+
+        tag(ModTags.Blocks.UNPAINTABLE)
+                .add(ModBlocks.GROUNDLIGHTBLUE.get())
+                .add(ModBlocks.GROUNDLIGHTWHITE.get())
+                .add(ModBlocks.GROUNDLIGHTGREEN.get())
+                .add(ModBlocks.GROUNDLIGHTRED.get())
+                .add(ModBlocks.PAINTLINEWHITE.get())
+                .add(ModBlocks.PAINTLINEYELLOW.get());
+
+
 
 
         //tag(BlockTags.NEEDS_IRON_TOOL)

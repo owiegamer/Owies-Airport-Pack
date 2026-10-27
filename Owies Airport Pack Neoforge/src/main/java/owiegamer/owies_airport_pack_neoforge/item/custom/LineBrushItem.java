@@ -27,6 +27,7 @@ import org.apache.logging.log4j.core.pattern.AbstractStyleNameConverter;
 import org.slf4j.Logger;
 import owiegamer.owies_airport_pack_neoforge.block.ModBlocks;
 import owiegamer.owies_airport_pack_neoforge.component.ModDataComponents;
+import owiegamer.owies_airport_pack_neoforge.util.ModTags;
 
 import java.util.List;
 
@@ -61,10 +62,7 @@ public class LineBrushItem extends Item {
            else {
                if (context.getLevel().getBlockState(context.getClickedPos().above()).is(Blocks.AIR)) {
                    if (paintType.equals("yellow_paint")) {
-                       if (context.getLevel().getBlockState(context.getClickedPos()).is(ModBlocks.PAINTLINEYELLOW.get())) {
-                           level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
-                       }
-                       else if (context.getLevel().getBlockState(context.getClickedPos()).is(ModBlocks.PAINTLINEWHITE.get())) {
+                       if (context.getLevel().getBlockState(context.getClickedPos()).is(ModTags.Blocks.UNPAINTABLE)) {
                            level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
                        }
                        else {
@@ -76,10 +74,7 @@ public class LineBrushItem extends Item {
                    }
                    if (paintType.equals("white_paint")) {
 
-                       if (context.getLevel().getBlockState(context.getClickedPos()).is(ModBlocks.PAINTLINEWHITE.get())) {
-                           level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
-                       }
-                       else if (context.getLevel().getBlockState(context.getClickedPos()).is(ModBlocks.PAINTLINEYELLOW.get())) {
+                       if (context.getLevel().getBlockState(context.getClickedPos()).is(ModTags.Blocks.UNPAINTABLE)) {
                            level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
                        }
                        else

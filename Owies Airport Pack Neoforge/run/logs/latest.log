@@ -1,13 +1,13 @@
-[20Oct2026 16:41:01.246] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.234, --assetIndex, 17, --assetsDir, C:\\Users\\owenp\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.234, --fml.neoFormVersion, 20240808.144430]
-[20Oct2026 16:41:01.247] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.10+7-LTS
-[20Oct2026 16:41:01.249] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.10 by Microsoft; OS Windows 11 arch amd64 version 10.0
-[20Oct2026 16:41:01.353] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
-[20Oct2026 16:41:01.450] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
-[20Oct2026 16:41:01.550] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
-[20Oct2026 16:41:01.627] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/owenp/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
-[20Oct2026 16:41:01.724] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: AMD Radeon RX 7900 XT GL version 4.6.0 Core Profile Context 2026.04.17.260319, ATI Technologies Inc.
-[20Oct2026 16:41:01.955] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
-[20Oct2026 16:41:01.957] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+[26Oct2026 20:37:05.372] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientdev, --version, 21.1.234, --assetIndex, 17, --assetsDir, C:\\Users\\owenp\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.234, --fml.neoFormVersion, 20240808.144430]
+[26Oct2026 20:37:05.374] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.10+7-LTS
+[26Oct2026 20:37:05.375] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.10 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[26Oct2026 20:37:05.474] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[26Oct2026 20:37:05.566] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[26Oct2026 20:37:05.656] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[26Oct2026 20:37:05.746] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/owenp/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
+[26Oct2026 20:37:05.826] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: AMD Radeon RX 7900 XT GL version 4.6.0 Core Profile Context 2026.04.17.260319, ATI Technologies Inc.
+[26Oct2026 20:37:06.092] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[26Oct2026 20:37:06.095] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
      Mod List:
 		Name Version (Mod Id)
 
@@ -18,134 +18,134 @@
 		Xaero's Minimap 26.5.0 (xaerominimap)
 		Xaero's World Map 1.46.0 (xaeroworldmap)
 		XaeroLib 1.7.3 (xaerolib)
-[20Oct2026 16:41:02.193] [main/INFO] [net.neoforged.fml.loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [xaerominimap, xaeroworldmap]
-[20Oct2026 16:41:03.731] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[20Oct2026 16:41:03.736] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
-[20Oct2026 16:41:03.746] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.234, --gameDir, ., --assetsDir, C:\Users\owenp\.gradle\caches\neoformruntime\assets, --assetIndex, 17]
-[20Oct2026 16:41:03.792] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
-[20Oct2026 16:41:03.792] [main/WARN] [mixin/]: Reference map 'worldedit-neoforge.mixins.refmap.json' for worldedit-neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
-[20Oct2026 16:41:03.793] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
-[20Oct2026 16:41:03.794] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
-[20Oct2026 16:41:03.795] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
-[20Oct2026 16:41:04.094] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
-[20Oct2026 16:41:05.498] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 289 milliseconds
-[20Oct2026 16:41:05.584] [main/WARN] [oshi.driver.windows.perfmon.PerfmonDisabled/]: Invalid registry value type detected for PerfOS counters. Should be REG_DWORD. Ignoring: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PerfOS\Performance\Disable Performance Counters.
-[20Oct2026 16:41:09.970] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20Oct2026 16:41:09.972] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20Oct2026 16:41:09.973] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20Oct2026 16:41:09.975] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[20Oct2026 16:41:09.975] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[20Oct2026 16:41:10.096] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/owenp/dev/projects/Minecraft%20mods/Owies%20Airport%20Pack/Owies%20Airport%20Pack%20Neoforge/build/moddev/artifacts/neoforge-21.1.234.jar%23192!/assets/.mcassetsroot' uses unexpected schema
-[20Oct2026 16:41:10.096] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/owenp/dev/projects/Minecraft%20mods/Owies%20Airport%20Pack/Owies%20Airport%20Pack%20Neoforge/build/moddev/artifacts/neoforge-21.1.234.jar%23192!/data/.mcassetsroot' uses unexpected schema
-[20Oct2026 16:41:10.128] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[20Oct2026 16:41:10.135] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
-[20Oct2026 16:41:10.246] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
-[20Oct2026 16:41:10.534] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
-[20Oct2026 16:41:10.534] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
-[20Oct2026 16:41:10.535] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
-[20Oct2026 16:41:10.537] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.234, for MC 1.21.1
-[20Oct2026 16:41:10.598] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
-[20Oct2026 16:41:10.610] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
-[20Oct2026 16:41:10.614] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
-[20Oct2026 16:41:10.618] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
-[20Oct2026 16:41:10.621] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
-[20Oct2026 16:41:10.624] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
-[20Oct2026 16:41:10.628] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
-[20Oct2026 16:41:10.637] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
-[20Oct2026 16:41:10.644] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
-[20Oct2026 16:41:10.647] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
-[20Oct2026 16:41:10.649] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
-[20Oct2026 16:41:10.652] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
-[20Oct2026 16:41:10.655] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
-[20Oct2026 16:41:10.669] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
-[20Oct2026 16:41:10.682] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
-[20Oct2026 16:41:10.684] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
-[20Oct2026 16:41:10.688] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
-[20Oct2026 16:41:10.691] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
-[20Oct2026 16:41:11.260] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [owies_airport_pack_neoforge]
-[20Oct2026 16:41:11.386] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/xaerolib, mod/worldedit, mod/xaerominimap, mod/owies_airport_pack_neoforge, mod/xaeroworldmap, mod/neoforge
-[20Oct2026 16:41:11.394] [Worker-Main-1/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 1/2!
-[20Oct2026 16:41:11.395] [Worker-Main-4/INFO] [owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge/]: HELLO FROM COMMON SETUP
-[20Oct2026 16:41:11.549] [Worker-Main-12/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
-[20Oct2026 16:41:11.591] [Worker-Main-4/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
-[20Oct2026 16:41:12.467] [Worker-Main-2/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.neoforge.NeoForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@56ce53b7]
-[20Oct2026 16:41:12.469] [Worker-Main-2/INFO] [com.sk89q.worldedit.neoforge.NeoForgeWorldEdit/]: WorldEdit for NeoForge (version 7.3.8+6939-7d32b45) is loaded
-[20Oct2026 16:41:12.489] [Worker-Main-2/INFO] [xaero.minimap.XaeroMinimap/]: Loading Xaero's Minimap - Stage 1/2
-[20Oct2026 16:41:12.489] [Worker-Main-10/INFO] [xaero.map.WorldMap/]: Loading Xaero's World Map - Stage 1/2
-[20Oct2026 16:41:12.490] [Worker-Main-15/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib client 1/2!
-[20Oct2026 16:41:12.871] [Render thread/INFO] [xaero.map.WorldMap/]: Loading Xaero's World Map - Stage 2/2
-[20Oct2026 16:41:12.878] [Render thread/INFO] [xaero.map.WorldMap/]: New world map region cache hash code: 1171295405
-[20Oct2026 16:41:13.140] [Render thread/INFO] [xaero.map.WorldMap/]: Registered player tracker system: map_synced
-[20Oct2026 16:41:13.142] [Render thread/INFO] [xaero.map.WorldMap/]: Xaero's WorldMap Mod: Xaero's minimap found!
-[20Oct2026 16:41:13.144] [Render thread/INFO] [xaero.map.WorldMap/]: Registered player tracker system: minimap_synced
-[20Oct2026 16:41:13.144] [Render thread/INFO] [xaero.map.WorldMap/]: No Optifine!
-[20Oct2026 16:41:13.144] [Render thread/INFO] [xaero.map.WorldMap/]: Xaero's World Map: No Vivecraft!
-[20Oct2026 16:41:13.165] [Render thread/INFO] [xaero.minimap.XaeroMinimap/]: Loading Xaero's Minimap - Stage 2/2
-[20Oct2026 16:41:13.493] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Registered player tracker system: minimap_synced
-[20Oct2026 16:41:13.494] [Render thread/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 2/2!
-[20Oct2026 16:41:13.494] [Render thread/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib client 2/2!
-[20Oct2026 16:41:13.635] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
-[20Oct2026 16:41:13.635] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
-[20Oct2026 16:41:13.659] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Speakers (Steam Streaming Speakers)
-[20Oct2026 16:41:13.660] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
-[20Oct2026 16:41:13.744] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
-[20Oct2026 16:41:13.750] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
-[20Oct2026 16:41:13.751] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
-[20Oct2026 16:41:13.751] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
-[20Oct2026 16:41:13.752] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
-[20Oct2026 16:41:13.759] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
-[20Oct2026 16:41:13.759] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
-[20Oct2026 16:41:13.759] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
-[20Oct2026 16:41:13.759] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
-[20Oct2026 16:41:13.893] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
-[20Oct2026 16:41:13.895] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
-[20Oct2026 16:41:13.895] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
-[20Oct2026 16:41:13.895] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
-[20Oct2026 16:41:13.895] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
-[20Oct2026 16:41:13.920] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[20Oct2026 16:41:13.977] [Render thread/INFO] [xaero.lib.XaeroLib/]: Successfully reloaded the XaeroLib shaders!
-[20Oct2026 16:41:13.981] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
-[20Oct2026 16:41:18.253] [Worker-Main-9/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.neoforge.NeoForgePlatform
-[20Oct2026 16:41:18.435] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1299 recipes
-[20Oct2026 16:41:18.556] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1408 advancements
-[20Oct2026 16:41:18.903] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
-[20Oct2026 16:41:18.904] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[20Oct2026 16:41:19.117] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[20Oct2026 16:41:19.322] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
-[20Oct2026 16:41:19.387] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
-[20Oct2026 16:41:19.387] [Server thread/INFO] [owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge/]: HELLO from server starting
-[20Oct2026 16:41:19.388] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 251 ms
-[20Oct2026 16:41:20.215] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
-[20Oct2026 16:41:20.216] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
-[20Oct2026 16:41:20.786] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:058ecba6] logged in with entity id 4 at (-24.96384538708474, -59.0, 10.396226751281121)
-[20Oct2026 16:41:20.857] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
-[20Oct2026 16:41:20.905] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Minimap required item set to nothing.
-[20Oct2026 16:41:20.905] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: New Xaero hud session initialized!
-[20Oct2026 16:41:20.982] [Render thread/INFO] [xaero.map.WorldMap/]: Fullscreen map required item set to nothing.
-[20Oct2026 16:41:21.013] [Render thread/INFO] [xaero.map.WorldMap/]: New world map session initialized!
-[20Oct2026 16:41:21.274] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Minimap updated server level id: 1597548186 for world ResourceKey[minecraft:dimension / minecraft:overworld]
-[20Oct2026 16:41:21.278] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 78 advancements
-[20Oct2026 16:41:21.572] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Reloading radar icon resources...
-[20Oct2026 16:41:21.624] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Reloaded radar icon resources!
-[20Oct2026 16:42:25.619] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[20Oct2026 16:42:25.631] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[20Oct2026 16:42:25.637] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[20Oct2026 16:42:25.637] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[20Oct2026 16:44:12.301] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
-[20Oct2026 16:44:12.303] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero hud session finalized.
-[20Oct2026 16:44:12.303] [Render thread/INFO] [xaero.map.WorldMap/]: Finalizing world map session...
-[20Oct2026 16:44:12.322] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
-[20Oct2026 16:44:12.323] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
-[20Oct2026 16:44:12.331] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
-[20Oct2026 16:44:12.344] [Thread-6/INFO] [xaero.map.WorldMap/]: World map cleaned normally!
-[20Oct2026 16:44:12.373] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[20Oct2026 16:44:12.373] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[20Oct2026 16:44:12.373] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[20Oct2026 16:44:12.407] [Render thread/INFO] [xaero.map.WorldMap/]: World map session finalized.
-[20Oct2026 16:44:12.434] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[20Oct2026 16:44:12.471] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[20Oct2026 16:44:12.474] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[20Oct2026 16:44:12.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World): All chunks are saved
-[20Oct2026 16:44:12.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[20Oct2026 16:44:12.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[20Oct2026 16:44:12.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[26Oct2026 20:37:06.265] [main/INFO] [net.neoforged.fml.loading.FMLServiceProvider/CORE]: Loading coremod script-engine for [xaerominimap, xaeroworldmap]
+[26Oct2026 20:37:07.476] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[26Oct2026 20:37:07.482] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[26Oct2026 20:37:07.489] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientdev' with arguments [--version, 21.1.234, --gameDir, ., --assetsDir, C:\Users\owenp\.gradle\caches\neoformruntime\assets, --assetIndex, 17]
+[26Oct2026 20:37:07.548] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Oct2026 20:37:07.549] [main/WARN] [mixin/]: Reference map 'worldedit-neoforge.mixins.refmap.json' for worldedit-neoforge.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Oct2026 20:37:07.549] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Oct2026 20:37:07.550] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Oct2026 20:37:07.551] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[26Oct2026 20:37:07.797] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[26Oct2026 20:37:08.838] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 199 milliseconds
+[26Oct2026 20:37:08.938] [main/WARN] [oshi.driver.windows.perfmon.PerfmonDisabled/]: Invalid registry value type detected for PerfOS counters. Should be REG_DWORD. Ignoring: HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\PerfOS\Performance\Disable Performance Counters.
+[26Oct2026 20:37:12.424] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[26Oct2026 20:37:12.425] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[26Oct2026 20:37:12.427] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[26Oct2026 20:37:12.427] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[26Oct2026 20:37:12.429] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[26Oct2026 20:37:12.520] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/owenp/dev/projects/Minecraft%20mods/Owies%20Airport%20Pack/Owies%20Airport%20Pack%20Neoforge/build/moddev/artifacts/neoforge-21.1.234.jar%23192!/assets/.mcassetsroot' uses unexpected schema
+[26Oct2026 20:37:12.522] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/owenp/dev/projects/Minecraft%20mods/Owies%20Airport%20Pack/Owies%20Airport%20Pack%20Neoforge/build/moddev/artifacts/neoforge-21.1.234.jar%23192!/data/.mcassetsroot' uses unexpected schema
+[26Oct2026 20:37:12.549] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[26Oct2026 20:37:12.555] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[26Oct2026 20:37:12.664] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[26Oct2026 20:37:12.897] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.234, for MC 1.21.1
+[26Oct2026 20:37:12.916] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
+[26Oct2026 20:37:12.916] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
+[26Oct2026 20:37:12.917] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[26Oct2026 20:37:12.960] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
+[26Oct2026 20:37:12.987] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
+[26Oct2026 20:37:13.000] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[26Oct2026 20:37:13.005] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[26Oct2026 20:37:13.007] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[26Oct2026 20:37:13.009] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[26Oct2026 20:37:13.014] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[26Oct2026 20:37:13.017] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[26Oct2026 20:37:13.026] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[26Oct2026 20:37:13.028] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[26Oct2026 20:37:13.031] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[26Oct2026 20:37:13.033] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[26Oct2026 20:37:13.035] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[26Oct2026 20:37:13.036] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[26Oct2026 20:37:13.037] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[26Oct2026 20:37:13.039] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[26Oct2026 20:37:13.043] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[26Oct2026 20:37:13.045] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[26Oct2026 20:37:13.456] [Render thread/INFO] [net.neoforged.neoforge.gametest.GameTestHooks/]: Enabled Gametest Namespaces: [owies_airport_pack_neoforge]
+[26Oct2026 20:37:13.570] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/xaerolib, mod/worldedit, mod/xaerominimap, mod/owies_airport_pack_neoforge, mod/xaeroworldmap, mod/neoforge
+[26Oct2026 20:37:13.579] [Worker-Main-1/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 1/2!
+[26Oct2026 20:37:13.581] [Worker-Main-4/INFO] [owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge/]: HELLO FROM COMMON SETUP
+[26Oct2026 20:37:13.730] [Worker-Main-12/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[26Oct2026 20:37:13.783] [Worker-Main-11/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[26Oct2026 20:37:14.595] [Worker-Main-2/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.neoforge.NeoForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@38ebc64b]
+[26Oct2026 20:37:14.598] [Worker-Main-2/INFO] [com.sk89q.worldedit.neoforge.NeoForgeWorldEdit/]: WorldEdit for NeoForge (version 7.3.8+6939-7d32b45) is loaded
+[26Oct2026 20:37:14.605] [Worker-Main-8/INFO] [xaero.minimap.XaeroMinimap/]: Loading Xaero's Minimap - Stage 1/2
+[26Oct2026 20:37:14.605] [Worker-Main-9/INFO] [xaero.map.WorldMap/]: Loading Xaero's World Map - Stage 1/2
+[26Oct2026 20:37:14.606] [Worker-Main-10/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib client 1/2!
+[26Oct2026 20:37:14.753] [Render thread/INFO] [xaero.map.WorldMap/]: Loading Xaero's World Map - Stage 2/2
+[26Oct2026 20:37:14.761] [Render thread/INFO] [xaero.map.WorldMap/]: New world map region cache hash code: 1171295405
+[26Oct2026 20:37:14.830] [Render thread/INFO] [xaero.map.WorldMap/]: Registered player tracker system: map_synced
+[26Oct2026 20:37:14.837] [Render thread/INFO] [xaero.map.WorldMap/]: Xaero's WorldMap Mod: Xaero's minimap found!
+[26Oct2026 20:37:14.847] [Render thread/INFO] [xaero.map.WorldMap/]: Registered player tracker system: minimap_synced
+[26Oct2026 20:37:14.847] [Render thread/INFO] [xaero.map.WorldMap/]: No Optifine!
+[26Oct2026 20:37:14.847] [Render thread/INFO] [xaero.map.WorldMap/]: Xaero's World Map: No Vivecraft!
+[26Oct2026 20:37:14.898] [Render thread/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 2/2!
+[26Oct2026 20:37:14.898] [Render thread/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib client 2/2!
+[26Oct2026 20:37:14.898] [Render thread/INFO] [xaero.minimap.XaeroMinimap/]: Loading Xaero's Minimap - Stage 2/2
+[26Oct2026 20:37:15.055] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Registered player tracker system: minimap_synced
+[26Oct2026 20:37:15.203] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[26Oct2026 20:37:15.203] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[26Oct2026 20:37:15.248] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Headphones (SteelSeries Arctis Nova 5)
+[26Oct2026 20:37:15.248] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[26Oct2026 20:37:15.317] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[26Oct2026 20:37:15.325] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[26Oct2026 20:37:15.325] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[26Oct2026 20:37:15.326] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[26Oct2026 20:37:15.326] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[26Oct2026 20:37:15.331] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[26Oct2026 20:37:15.331] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[26Oct2026 20:37:15.331] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[26Oct2026 20:37:15.331] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[26Oct2026 20:37:15.464] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[26Oct2026 20:37:15.465] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[26Oct2026 20:37:15.466] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[26Oct2026 20:37:15.466] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[26Oct2026 20:37:15.466] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/gui.png-atlas
+[26Oct2026 20:37:15.493] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[26Oct2026 20:37:15.558] [Render thread/INFO] [xaero.lib.XaeroLib/]: Successfully reloaded the XaeroLib shaders!
+[26Oct2026 20:37:15.562] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[26Oct2026 20:37:23.577] [Worker-Main-2/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.neoforge.NeoForgePlatform
+[26Oct2026 20:37:23.719] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1299 recipes
+[26Oct2026 20:37:23.839] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1408 advancements
+[26Oct2026 20:37:24.184] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[26Oct2026 20:37:24.184] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[26Oct2026 20:37:24.386] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[26Oct2026 20:37:24.578] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[26Oct2026 20:37:24.636] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[26Oct2026 20:37:24.636] [Server thread/INFO] [owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge/]: HELLO from server starting
+[26Oct2026 20:37:24.639] [progressListener/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 240 ms
+[26Oct2026 20:37:25.413] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[26Oct2026 20:37:25.413] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[26Oct2026 20:37:25.906] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:d5800955] logged in with entity id 3 at (-6.674055972343004, -60.0, -7.047735138642206)
+[26Oct2026 20:37:25.983] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[26Oct2026 20:37:26.019] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Minimap required item set to nothing.
+[26Oct2026 20:37:26.019] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: New Xaero hud session initialized!
+[26Oct2026 20:37:26.083] [Render thread/INFO] [xaero.map.WorldMap/]: Fullscreen map required item set to nothing.
+[26Oct2026 20:37:26.107] [Render thread/INFO] [xaero.map.WorldMap/]: New world map session initialized!
+[26Oct2026 20:37:26.370] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Minimap updated server level id: 1597548186 for world ResourceKey[minecraft:dimension / minecraft:overworld]
+[26Oct2026 20:37:26.375] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 78 advancements
+[26Oct2026 20:37:26.680] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Reloading radar icon resources...
+[26Oct2026 20:37:26.720] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Reloaded radar icon resources!
+[26Oct2026 20:37:32.625] [Server thread/INFO] [owiegamer.owies_airport_pack_neoforge.item.custom.LineBrushItem/]: Was Paint Bucket
+[26Oct2026 20:37:32.825] [Server thread/INFO] [owiegamer.owies_airport_pack_neoforge.item.custom.LineBrushItem/]: Was Paint Bucket
+[26Oct2026 20:37:32.975] [Server thread/INFO] [owiegamer.owies_airport_pack_neoforge.item.custom.LineBrushItem/]: Was Paint Bucket
+[26Oct2026 20:37:33.175] [Server thread/INFO] [owiegamer.owies_airport_pack_neoforge.item.custom.LineBrushItem/]: Was Paint Bucket
+[26Oct2026 20:38:31.515] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[26Oct2026 20:38:31.515] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero hud session finalized.
+[26Oct2026 20:38:31.517] [Render thread/INFO] [xaero.map.WorldMap/]: Finalizing world map session...
+[26Oct2026 20:38:31.518] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Disconnected
+[26Oct2026 20:38:31.518] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev left the game
+[26Oct2026 20:38:31.531] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[26Oct2026 20:38:31.558] [Thread-6/INFO] [xaero.map.WorldMap/]: World map cleaned normally!
+[26Oct2026 20:38:31.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[26Oct2026 20:38:31.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[26Oct2026 20:38:31.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[26Oct2026 20:38:31.598] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[26Oct2026 20:38:31.621] [Render thread/INFO] [xaero.map.WorldMap/]: World map session finalized.
+[26Oct2026 20:38:31.625] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[26Oct2026 20:38:31.628] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[26Oct2026 20:38:31.636] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World): All chunks are saved
+[26Oct2026 20:38:31.636] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[26Oct2026 20:38:31.636] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[26Oct2026 20:38:31.636] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
