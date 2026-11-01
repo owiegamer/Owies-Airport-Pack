@@ -35,7 +35,4 @@ public class RadarScreen extends Block {
 
     }
 
-    public test {
-
-    }
 }

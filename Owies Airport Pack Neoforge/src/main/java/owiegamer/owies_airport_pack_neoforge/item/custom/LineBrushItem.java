@@ -32,7 +32,6 @@ import owiegamer.owies_airport_pack_neoforge.util.ModTags;
 import java.util.List;
 
 public class LineBrushItem extends Item {
-    private static final Logger LOGGER = LogUtils.getLogger();
     public LineBrushItem(Properties properties) {
         super(properties);
     }
@@ -40,28 +39,25 @@ public class LineBrushItem extends Item {
     @Override
     public InteractionResult useOn(UseOnContext context) {
         Level level = context.getLevel();
-        Player player = context.getPlayer();
         Block clickedBlock = level.getBlockState(context.getClickedPos()).getBlock();
         ItemStack stack = context.getItemInHand();
         String paintType = stack.getOrDefault(ModDataComponents.PAINTTYPE.get(), "");
 
        if(!level.isClientSide){
-
            // this checks if you clicked on a paint bucket
            if (clickedBlock == ModBlocks.PAINTBUCKETYELLOW.get()) {
-               LOGGER.info("Was Paint Bucket");
                level.playSound(null, context.getClickedPos(), SoundEvents.GENERIC_SPLASH, SoundSource.BLOCKS);
                context.getItemInHand().set(ModDataComponents.PAINTTYPE.get(), "yellow_paint");
-
-
-
            } else if (clickedBlock == ModBlocks.PAINTBUCKETWHITE.get()) {
                level.playSound(null, context.getClickedPos(), SoundEvents.GENERIC_SPLASH, SoundSource.BLOCKS);
                context.getItemInHand().set(ModDataComponents.PAINTTYPE.get(), "white_paint");
            }
            else {
-               if (context.getLevel().getBlockState(context.getClickedPos().above()).is(Blocks.AIR)) {
-                   if (paintType.equals("yellow_paint")) {
+
+               switch (paintType) {
+                  // checks if yellow paint is selected
+                   case "yellow_paint":
+                       // dose stuff
                        if (context.getLevel().getBlockState(context.getClickedPos()).is(ModTags.Blocks.UNPAINTABLE)) {
                            level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
                        }
@@ -71,9 +67,10 @@ public class LineBrushItem extends Item {
                            level.updateNeighborsAt(linePos, ModBlocks.PAINTLINEYELLOW.get());
                            level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
                        }
-                   }
-                   if (paintType.equals("white_paint")) {
-
+                       break;
+                   // checks if white paint is selected
+                   case "white_paint":
+                       // also does stuff
                        if (context.getLevel().getBlockState(context.getClickedPos()).is(ModTags.Blocks.UNPAINTABLE)) {
                            level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
                        }
@@ -84,10 +81,13 @@ public class LineBrushItem extends Item {
                            level.updateNeighborsAt(linePos, ModBlocks.PAINTLINEWHITE.get());
                            level.playSound(null, context.getClickedPos(), SoundEvents.SLIME_BLOCK_HIT, SoundSource.BLOCKS);
                        }
-                   }
+
+                       break;
                }
            }
         }
+
+
 
 
         return InteractionResult.SUCCESS;
