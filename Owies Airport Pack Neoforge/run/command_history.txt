@@ -1,6 +1,3 @@
-/give Dev owies_airport_pack_neoforge:ground_light_blue
-/give Dev owies_airport_pack_neoforge:ground_light_white
-/time set night
 /time set day
 /gamemode survival
 /gamemode creative
@@ -48,3 +45,6 @@
 /time set day
 //set owies_airport_pack_neoforge:asphalt
 //set owies_airport_pack_neoforge:runway_concrete
+/give Dev owies_airport_pack_neoforge:radar
+/time set day
+/give Dev owies_airport_pack_neoforge:radar_screen

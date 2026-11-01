@@ -425,5 +425,11 @@
     },
     "done": true
   },
+  "dashpanels:recipes/redstone/panel_link": {
+    "criteria": {
+      "has_link": "2026-10-28 13:38:42 -0400"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

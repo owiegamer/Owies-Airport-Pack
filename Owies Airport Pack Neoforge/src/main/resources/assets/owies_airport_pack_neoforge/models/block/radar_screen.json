@@ -1,0 +1,25 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "owies_airport_pack_neoforge:block/radar_screen_texture",
+		"particle": "owies_airport_pack_neoforge:block/radar_screen_texture"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 3],
+			"rotation": {"angle": 0, "axis": "y", "origin": [14, 0, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 4], "texture": "#0"},
+				"east": {"uv": [4, 0, 4.75, 4], "texture": "#0"},
+				"south": {"uv": [0, 4, 4, 8], "texture": "#0"},
+				"west": {"uv": [4, 4, 4.75, 8], "texture": "#0"},
+				"up": {"uv": [4.75, 0, 8.75, 0.75], "texture": "#0"},
+				"down": {"uv": [4.75, 0.75, 8.75, 1.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {}
+}

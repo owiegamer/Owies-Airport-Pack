@@ -12,6 +12,7 @@ import owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge;
 import owiegamer.owies_airport_pack_neoforge.block.custom.GroundLight;
 import owiegamer.owies_airport_pack_neoforge.block.custom.PaintBucketBlock;
 import owiegamer.owies_airport_pack_neoforge.block.custom.PaintLine;
+import owiegamer.owies_airport_pack_neoforge.block.custom.RadarScreen;
 import owiegamer.owies_airport_pack_neoforge.item.ModItems;
 
 
@@ -123,13 +124,22 @@ import java.util.function.Supplier;
                         .sound(SoundType.STONE)));
 
 
-//        public static final DeferredBlock<Block> RADAR = registerBlock("radar",
-//                () -> new PaintBucketBlock(BlockBehaviour.Properties.of()
-//                        .strength(4f)
-//                        .dynamicShape()
-//                        .noOcclusion()
-//                        .requiresCorrectToolForDrops()
-//                        .sound(SoundType.STONE)));
+        public static final DeferredBlock<Block> RADAR = registerBlock("radar",
+                () -> new Block(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
+
+        public static final DeferredBlock<Block> RADAR_SCREEN = registerBlock("radar_screen",
+                () -> new RadarScreen(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
+
 
 
 
