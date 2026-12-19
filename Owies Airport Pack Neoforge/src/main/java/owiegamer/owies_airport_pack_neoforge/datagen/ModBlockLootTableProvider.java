@@ -34,6 +34,10 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.RUNWAYCONCRETE.get());
         dropSelf(ModBlocks.PAINTBUCKETYELLOW.get());
         dropSelf(ModBlocks.PAINTBUCKETWHITE.get());
+        dropSelf(ModBlocks.RADAR.get());
+        dropSelf(ModBlocks.RADAR_SCREEN.get());
+        dropSelf(ModBlocks.AIRPORT_FENCE.get());
+
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops) {

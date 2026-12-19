@@ -16,7 +16,6 @@ public class ModCreativeModeTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, OwiesAirportPackNeoforge.MOD_ID);
 
 
-
     public static final Supplier<CreativeModeTab> OWIES_AIRPORT_PACK_NEOFORGE_BLOCK_TAB = CREATIVE_MODE_TAB.register("owies_airport_pack_blocks_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.GROUNDLIGHTRED))
                     .title(Component.translatable("creativetab.owies_airport_pack_neoforge.blocks"))

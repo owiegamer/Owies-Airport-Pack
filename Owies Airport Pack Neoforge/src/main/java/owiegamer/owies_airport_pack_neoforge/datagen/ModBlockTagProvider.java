@@ -39,7 +39,17 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.GROUNDLIGHTGREEN.get())
                 .add(ModBlocks.GROUNDLIGHTRED.get())
                 .add(ModBlocks.PAINTLINEWHITE.get())
-                .add(ModBlocks.PAINTLINEYELLOW.get());
+                .add(ModBlocks.PAINTLINEYELLOW.get())
+                .add(ModBlocks.NUMBER_0.get())
+                .add(ModBlocks.NUMBER_1.get())
+                .add(ModBlocks.NUMBER_2.get())
+                .add(ModBlocks.NUMBER_3.get())
+                .add(ModBlocks.NUMBER_4.get())
+                .add(ModBlocks.NUMBER_5.get())
+                .add(ModBlocks.NUMBER_6.get())
+                .add(ModBlocks.NUMBER_7.get())
+                .add(ModBlocks.NUMBER_8.get())
+                .add(ModBlocks.NUMBER_9.get());
 
 
 

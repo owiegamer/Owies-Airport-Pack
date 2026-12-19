@@ -1,0 +1,72 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "owies_airport_pack_neoforge:block/number_0_texture",
+		"particle": "owies_airport_pack_neoforge:block/number_0_texture"
+	},
+	"elements": [
+		{
+			"from": [-6, 0.1, -12],
+			"to": [0, 0.1, 27],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-6, 0.1, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 9.75, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 9.75, 0], "texture": "#0"},
+				"up": {"uv": [0, 0, 1.5, 9.75], "texture": "#0"},
+				"down": {"uv": [1.5, 0, 3, 9.75], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0.1, -12],
+			"to": [16, 0.1, -6],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0.1, -6]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"up": {"uv": [6, 3, 10, 4.5], "texture": "#0"},
+				"down": {"uv": [6, 4.5, 10, 6], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 0.1, 21],
+			"to": [16, 0.1, 27],
+			"rotation": {"angle": 0, "axis": "y", "origin": [2, 0.1, 27]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 4, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"up": {"uv": [6, 0, 10, 1.5], "texture": "#0"},
+				"down": {"uv": [6, 1.5, 10, 3], "texture": "#0"}
+			}
+		},
+		{
+			"from": [16, 0.1, -12],
+			"to": [22, 0.1, 27],
+			"rotation": {"angle": 0, "axis": "y", "origin": [22, 0.1, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 9.75, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 1.5, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 9.75, 0], "texture": "#0"},
+				"up": {"uv": [3, 0, 4.5, 9.75], "texture": "#0"},
+				"down": {"uv": [4.5, 0, 6, 9.75], "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "main",
+			"origin": [22, 0, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

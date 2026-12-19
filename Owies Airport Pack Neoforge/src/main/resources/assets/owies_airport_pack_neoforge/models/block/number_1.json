@@ -1,0 +1,33 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "owies_airport_pack_neoforge:block/number_texture",
+		"particle": "owies_airport_pack_neoforge:block/number_texture"
+	},
+	"elements": [
+		{
+			"from": [5, 0.1, -11.9],
+			"to": [11, 0.1, 28],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0.1, -1]},
+			"faces": {
+				"north": {"uv": [0, 0, 3, 0], "texture": "#0"},
+				"east": {"uv": [0, 0, 14, 0], "texture": "#0"},
+				"south": {"uv": [0, 0, 3, 0], "texture": "#0"},
+				"west": {"uv": [0, 0, 14, 0], "texture": "#0"},
+				"up": {"uv": [0, 0, 14, 3], "rotation": 270, "texture": "#0"},
+				"down": {"uv": [0, 3, 14, 6], "rotation": 90, "texture": "#0"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [11.1, 0.1, 5],
+			"scope": 0,
+			"color": 0,
+			"children": [0]
+		}
+	]
+}

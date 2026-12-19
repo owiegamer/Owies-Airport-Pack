@@ -10,6 +10,7 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import owiegamer.owies_airport_pack_neoforge.OwiesAirportPackNeoforge;
 import owiegamer.owies_airport_pack_neoforge.block.custom.GroundLight;
+import owiegamer.owies_airport_pack_neoforge.block.custom.Number;
 import owiegamer.owies_airport_pack_neoforge.block.custom.PaintBucketBlock;
 import owiegamer.owies_airport_pack_neoforge.block.custom.PaintLine;
 import owiegamer.owies_airport_pack_neoforge.block.custom.RadarScreen;
@@ -140,22 +141,112 @@ import java.util.function.Supplier;
                         .requiresCorrectToolForDrops()
                         .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<FenceBlock> AIRPORT_FENCE = registerBlock("airport_fence",
+                () -> new FenceBlock(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
 
+        public static final DeferredBlock<Block> NUMBER_0 = registerBlock("number_0",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_1 = registerBlock("number_1",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_2 = registerBlock("number_2",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_3 = registerBlock("number_3",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_4 = registerBlock("number_4",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_5 = registerBlock("number_5",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_6 = registerBlock("number_6",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_7 = registerBlock("number_7",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
+        public static final DeferredBlock<Block> NUMBER_8 = registerBlock("number_8",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
-
-
-
-
-
+        public static final DeferredBlock<Block> NUMBER_9 = registerBlock("number_9",
+                () -> new Number(BlockBehaviour.Properties.of()
+                        .strength(4f)
+                        .dynamicShape()
+                        .noOcclusion()
+                        .instabreak()
+                        .noLootTable()
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE)));
 
         private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
             DeferredBlock<T> toReturn = BLOCKS.register(name, block);

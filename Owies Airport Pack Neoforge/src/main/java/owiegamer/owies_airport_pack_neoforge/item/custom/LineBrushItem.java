@@ -36,6 +36,9 @@ public class LineBrushItem extends Item {
         super(properties);
     }
 
+
+
+
     @Override
     public InteractionResult useOn(UseOnContext context) {
         Level level = context.getLevel();
@@ -86,10 +89,6 @@ public class LineBrushItem extends Item {
                }
            }
         }
-
-
-
-
         return InteractionResult.SUCCESS;
     }
 
@@ -98,17 +97,16 @@ public class LineBrushItem extends Item {
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack itemstack = player.getItemInHand(hand);
 
-        // Check if the player is sneaking (holding shift)
+
         if (player.isShiftKeyDown()) {
             if (!level.isClientSide()) {
-                // FIX: Use itemstack instead of context, and set the data component
+
                 itemstack.set(ModDataComponents.PAINTTYPE.get(), "");
             }
-            // FIX: Return the modified itemstack so the game saves the changes
+
             return InteractionResultHolder.success(itemstack);
         }
 
-        // Regular right-click logic (without shift)
         return InteractionResultHolder.pass(itemstack);
     }
 

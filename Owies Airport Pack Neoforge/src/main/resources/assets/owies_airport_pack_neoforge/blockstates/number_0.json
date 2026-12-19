@@ -1,0 +1,20 @@
+
+      {
+        "variants": {
+          "facing=east": {
+            "model": "owies_airport_pack_neoforge:block/number_0",
+            "y": 90
+          },
+          "facing=north": {
+            "model": "owies_airport_pack_neoforge:block/number_0"
+          },
+          "facing=south": {
+            "model": "owies_airport_pack_neoforge:block/number_0",
+            "y": 180
+          },
+          "facing=west": {
+            "model": "owies_airport_pack_neoforge:block/number_0",
+            "y": 270
+          }
+        }
+      }

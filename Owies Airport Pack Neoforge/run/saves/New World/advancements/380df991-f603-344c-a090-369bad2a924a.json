@@ -431,5 +431,71 @@
     },
     "done": true
   },
+  "dashpanels:recipes/redstone/control_panel": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_torch": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/clock": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dropper": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_block": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "dashpanels:recipes/redstone/ceiling_control_panel": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/note_block": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "dashpanels:recipes/redstone/wall_control_panel": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/target": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/compass": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/piston": {
+    "criteria": {
+      "has_redstone": "2026-11-03 18:40:04 -0500"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

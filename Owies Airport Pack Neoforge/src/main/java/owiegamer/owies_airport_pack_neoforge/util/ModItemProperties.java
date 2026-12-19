@@ -1,4 +1,4 @@
-package owiegamer.owies_airport_pack_neoforge.utill;
+package owiegamer.owies_airport_pack_neoforge.util;
 
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
